@@ -1,0 +1,4 @@
+Figuras e instruções-base dos exercícios: Free Exercise DB
+https://github.com/yuhonas/free-exercise-db
+Licença: The Unlicense (domínio público), conferida em 20/10/2026 pela API do GitHub e pelo README.
+As figuras foram reduzidas de tamanho e os textos foram traduzidos e resumidos para o português no Carga.
